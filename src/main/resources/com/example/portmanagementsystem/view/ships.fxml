@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<VBox spacing="15"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.portmanagementsystem.controller.ShipController">
+
+    <Label text="إدارة السفن"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+    <!-- إضافة سفينة -->
+    <HBox spacing="10">
+        <TextField fx:id="imoField" promptText="IMO"/>
+        <TextField fx:id="nameField" promptText="اسم السفينة"/>
+        <TextField fx:id="companyField" promptText="الشركة"/>
+        <Button text="إضافة" onAction="#addShip"/>
+    </HBox>
+
+    <!-- جدول السفن -->
+    <TableView fx:id="shipTable" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="imoCol" text="IMO" prefWidth="150"/>
+            <TableColumn fx:id="nameCol" text="اسم السفينة" prefWidth="200"/>
+            <TableColumn fx:id="companyCol" text="الشركة" prefWidth="200"/>
+        </columns>
+    </TableView>
+
+</VBox>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<VBox spacing="20"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.portmanagementsystem.controller.ArrivalController">
+
+    <Label text="إدارة الوصولات"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+    <!-- تسجيل وصول -->
+    <HBox spacing="10">
+        <TextField fx:id="arrivalRefField" promptText="رقم الوصول"/>
+        <ComboBox fx:id="shipComboBox" promptText="اختر السفينة"/>
+        <DatePicker fx:id="arrivalDatePicker"/>
+        <Button text="تسجيل وصول" onAction="#addArrival"/>
+    </HBox>
+
+    <Button text="تسجيل مغادرة"
+            onAction="#registerDeparture"
+            style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+
+    <!-- جدول الوصولات -->
+    <TableView fx:id="arrivalTable" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="refCol" text="رقم الوصول" prefWidth="150"/>
+            <TableColumn fx:id="shipCol" text="IMO السفينة" prefWidth="150"/>
+            <TableColumn fx:id="arrivalDateCol" text="تاريخ الوصول" prefWidth="150"/>
+        </columns>
+    </TableView>
+
+</VBox>

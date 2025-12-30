@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.control.Label?>
+<VBox spacing="20" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.portmanagementsystem.controller.DashboardController">
+
+    <Label text="Dashboard - Port Management System"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+    <GridPane hgap="20" vgap="20">
+
+        <Label text="🚢 السفن في الميناء:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <Label fx:id="currentShipsLabel" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="🏗️ الأرصفة المتاحة:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Label fx:id="availableBerthsLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="📦 الحاويات النشطة:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Label fx:id="activeContainersLabel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="⚓ وصولات اليوم:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <Label fx:id="todayArrivalsLabel" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+    </GridPane>
+</VBox>
